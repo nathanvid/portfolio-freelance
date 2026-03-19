@@ -21,6 +21,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Nathan Vidal — Développeur web freelance",
   description: "Création de sites web sur-mesure pour TPE, startups et artisans.",
+  icons: {
+    icon: "/Logo Nathan Vidal.svg",
+  },
 };
 
 export default function RootLayout({
